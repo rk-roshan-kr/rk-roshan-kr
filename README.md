@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
-    <img src="hero-light.svg" alt="Roshan Kumar Gupta, independent researcher, one person" width="100%">
+    <img src="hero-light.svg" alt="Roshan Kumar Gupta, founder of earthoslab" width="100%">
   </picture>
 </p>
 
-> I'm nineteen and I work alone. Intelligence comes from architecture, not scale. This page is that bet written in code instead of an essay.
+> I'm nineteen and I'm building earthoslab. Intelligence comes from architecture, not scale. This page is that bet written in code instead of an essay.
 
 ## earthoslab
 
-earthoslab is my lab, and I'm the only one in it. Synapse is what gets built here, and the book came out of it.
+earthoslab is a research lab I founded. Synapse is what gets built here, and the book came out of it.
 
 The bet: a system holding a model of cause and effect can do things a bigger system that only predicts cannot. I'd rather settle that with code than with an argument.
 
