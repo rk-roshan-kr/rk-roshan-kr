@@ -5,13 +5,13 @@
   </picture>
 </p>
 
-> I'm nineteen and I work alone. I think intelligence comes from architecture rather than scale, and this page is what that bet looks like when it is code instead of an essay.
+> I'm nineteen and I work alone. Intelligence comes from architecture, not scale. This page is that bet written in code instead of an essay.
 
 ## earthoslab
 
-earthoslab is my lab. It's just me. Synapse gets built here and the book came out of it.
+earthoslab is my lab, and I'm the only one in it. Synapse is what gets built here, and the book came out of it.
 
-The bet is that a system holding a model of cause and effect can do things a bigger system that only predicts cannot. I'd rather settle that with code than with an argument.
+The bet: a system holding a model of cause and effect can do things a bigger system that only predicts cannot. I'd rather settle that with code than with an argument.
 
 ---
 
@@ -71,8 +71,12 @@ Transit detection in NASA TESS photometry. A planet crossing its star dims it by
 
 ---
 
+## Now
+
+Building the first public demo of Synapse: a personal agent whose memory persists past the conversation.
+
 ## Elsewhere
 
-[LinkedIn](https://linkedin.com/in/roshankumargupta-0xc0de) · [Website](https://roshankumargupta.tech) · [earthoslab.com](https://earthoslab.com) · [earthos.shop](https://earthos.shop) · [roshankumargupta.sh@gmail.com](mailto:roshankumargupta.sh@gmail.com)
+[LinkedIn](https://linkedin.com/in/roshan-kumar-gupta-582594267) · [Website](https://roshankumargupta.tech) · [earthoslab.com](https://earthoslab.com) · [earthos.shop](https://earthos.shop) · [roshan@earthoslab.com](mailto:roshan@earthoslab.com)
 
 If you think scale alone gets there, tell me why. I answer my email.
