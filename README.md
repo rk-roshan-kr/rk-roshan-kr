@@ -19,6 +19,11 @@ The bet: a system holding a model of cause and effect can do things a bigger sys
 
 A signed causal graph, not a neural network. Every edge carries a polarity, so the system knows whether a cause pushes something up or down. It writes what it learns straight into state instead of retraining, quarantines claims that contradict what it already holds, and says nothing when it has no grounded path.
 
+
+<p align="center">
+  <img src="synapse-graph.svg" alt="The signed causal graph: wood to fire to ash, and a claim quarantined" width="100%">
+</p>
+
 |  | a language model | Synapse |
 | :--- | :--- | :--- |
 | optimises for | the next token | causal transitions |
@@ -49,6 +54,11 @@ It's not an LLM and the code is private. [earthoslab.com](https://earthoslab.com
 
 Transit detection in NASA TESS photometry. A planet crossing its star dims it by a fraction of a percent for a few hours, and in a sparse light curve that signal is a handful of points inside a lot of noise.
 
+
+<p align="center">
+  <img src="tars-curve.svg" alt="A light curve with a transit dip, and the shapes that fail the physics test" width="100%">
+</p>
+
 1. Find the dips.
 2. Test each one against the shape a transit must have.
 3. Throw out what the physics does not allow.
@@ -66,6 +76,11 @@ Transit detection in NASA TESS photometry. A planet crossing its star dims it by
 ## FieldChain
 
 *FieldChain: A Wire-Speed Primitive for Energy-Efficient Storage Integrity.*
+
+
+<p align="center">
+  <img src="fieldchain-path.svg" alt="A chain of storage blocks verified by a pulse along the write path" width="100%">
+</p>
 
 **Best Student Paper. CCNCPS 2026, Dubai.**
 
